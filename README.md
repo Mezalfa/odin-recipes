@@ -9,6 +9,6 @@ This is my first project from The Odin Project curriculum. It's a basic recipe w
 - File organization
 
 ## Recipes included
-- Recipe 1 name
-- Recipe 2 name
-- Recipe 3 name
+- Lasagna
+- Burrito
+- Pizza
